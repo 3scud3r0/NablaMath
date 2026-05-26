@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nablamath"
+version = "0.1.0"
+description = "Modular math/physics report generation toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "NablaMath" }]
+dependencies = []
+
+[project.optional-dependencies]
+full = ["numpy>=1.24", "matplotlib>=3.8", "pypdf>=4.0"]
+
+[project.scripts]
+nablamath = "nablamath.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nablamath*"]
